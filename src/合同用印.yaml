@@ -1,0 +1,37 @@
+$schema: Dialog
+
+Dialog:
+  title: 合同用印
+
+  characters:
+
+  - name: 潘潘
+    avatar: https://res.pandateacher.com/K3EHRUAO1618814416061.png
+   
+  
+  contents: 
+      
+  - Utterance:
+       name: 潘潘
+       messages:
+       - 合同用印场景一般如下。
+  - Quotation:
+      text: 采购/推广/服务/技术/工程/租赁合同
+      
+  - Utterance:
+       name: 潘潘
+       messages:
+       - 首先你需要在钉钉提交合同审批。
+  - Image:
+        url: https://res.pandateacher.com/9BJD9SB81620910179779.gif
+  - Utterance:
+      name: 潘潘
+      messages:
+            - 审批通过后你会收到通知，然后就可以准备盖章了。
+  - Image:
+        url: https://res.pandateacher.com/99RYKKB51620968575371.png
+  - Utterance:
+        name: 潘潘
+        messages:  
+        - 有问题记得钉钉咨询 法务-海汶。
+  - (call) : 路径选择3     

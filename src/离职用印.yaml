@@ -1,0 +1,46 @@
+$schema: Dialog
+
+Dialog:
+  title: 离职用印
+
+  characters:
+
+  - name: 潘潘
+    avatar: https://res.pandateacher.com/K3EHRUAO1618814416061.png
+   
+  
+  contents: 
+      
+  - Utterance:
+     name: 潘潘
+     messages:
+     - 亲爱的小伙伴，感谢你选择风变，很遗憾接下来不能并肩前行了，就让本喵陪你走完最后一段旅程吧。
+  
+ 
+  - Utterance:
+     name: 潘潘
+     messages:
+     - 首先你需要在钉钉提交离职申请。
+  - Image:
+            url: https://res.pandateacher.com/42VW7V2Y1620910179814.gif
+  - Utterance:
+            name: 潘潘
+            messages:
+            - 审批通过后你会收到通知，然后找部门助理/BP领取离职文件。
+            - 一份是👉离职证明，按照提示填好即可；
+            - 一份是👉离职交接表，**全部负责人签好字**方可前往O2盖章。
+  - Image:
+        url: https://static.cleword.cn/uploads/162cc699/gyhRlaCcJCzwTegleMPCa.webp.png
+  - Utterance:
+            name: 潘潘
+            messages:  
+            - 附上本喵贴心路线指南👇妈妈再也不用担心你迷路啦~😜
+  - Image:
+        url: https://static.cleword.cn/uploads/162cc699/_vscPdoSx4auvAvuJptky.webp.png
+  - Utterance:
+            name: 潘潘
+            messages:
+            - 离职证明盖章后一分为二，上半联自留，下半联随离职交接表一同交给O2-郭莹。
+            - 至此所有离职手续办理完毕，祝你今后一切顺利~
+       
+  - (call) : 路径选择3     

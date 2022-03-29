@@ -1,0 +1,46 @@
+$schema: Dialog
+
+Dialog:
+  title: 时间地点
+
+  characters:
+
+  - name: 潘潘
+    avatar: https://res.pandateacher.com/K3EHRUAO1618814416061.png
+   
+  - name: 海汶
+    avatar: https://res.pandateacher.com/1IB1HAQK1618990266419.jpeg
+    direction: right
+
+  contents: 
+  - Utterance:
+     name: 潘潘
+     messages:
+     - 用印时间是固定的，每周***工作日下午5点到6点。***
+     - 如有特殊情况要提前和 **xx** 协调时间
+  - Image:
+            url: https://res.pandateacher.com/M6GQ4HAC1620910201345.png
+      
+  - Utterance:
+     name: 潘潘
+     messages:
+     - 用印需要到28楼O2工作室找**xx**。
+     - 详细的路线如下，可不要迷路哦。
+  - Image:
+            url: https://static.cleword.cn/images/ccTtw5ReoO9si20GLnAMf.png
+  - Utterance:
+     name: 海汶
+     messages:
+     - 如果我开会或有其他事情的话会及时在钉钉上修改我的状态。
+     - 来之前一定要先看我的钉钉呀，别白跑一趟啦。
+  - Utterance:
+     name: 潘潘
+     messages:
+     - 盖章的时间地点都是固定的，通用型知识你记住了吗？
+  - 单选:
+      选项:
+      - 知道啦~
+  
+  - (call): 答疑版目录
+  
+  

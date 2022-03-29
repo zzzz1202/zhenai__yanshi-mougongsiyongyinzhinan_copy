@@ -1,0 +1,35 @@
+$schema: Dialog
+
+Dialog:
+  title: '路径选择1'
+
+  characters:
+
+
+  - name: 潘潘
+    avatar: https://res.pandateacher.com/K3EHRUAO1618814416061.png
+    
+
+ 
+  contents:
+
+  - Utterance:
+      name: 潘潘
+      messages:
+      - 在开始之前，你需要确定你的学习状态，本喵为此设置了不同的学习路径，请你选择：
+
+  - RedioInput:
+      options:
+        - 我想系统的了解用印指南
+        - 我想直接查询某一条信息
+               
+  - (match):
+      - pattern: 我想系统的了解用印指南
+        contents: 
+        - (call): 用印指南
+        
+      - pattern: 我想直接查询某一条信息
+        contents: 
+        - (call): 答疑版目录
+             
+ 

@@ -1,0 +1,19 @@
+$schema: Slideshow
+
+
+Slideshow:
+  title: 用印指南
+
+
+  contents:
+    - Text: |
+        #**欢迎来到用印指南**🧭
+    
+
+    - 调用: 准备
+    - Text: |
+        ##结束
+    
+    
+  
+   

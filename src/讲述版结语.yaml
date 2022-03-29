@@ -1,0 +1,38 @@
+$schema: Dialog
+
+Dialog:
+  title: 'L讲述版结语'
+
+  characters:
+
+  - name: 潘潘
+    avatar: https://res.pandateacher.com/K3EHRUAO1618814416061.png
+   
+  contents:
+
+  - Utterance:
+      name: 潘潘
+      messages:
+      - 恭喜你完成了本次学习
+      - 至此所有用印相关的问题都解释清楚啦
+  - 撒花:
+       occured: true  
+       
+  - 撒花:
+  
+ 
+  - Utterance:
+      name: 潘潘
+      messages:  
+      - 本指南没有满足你的学习需求呢
+      - 如果还有不清楚或者觉得优化的地方可以给本喵提意见哦
+  - 文本输入:
+      缺省显示: 请输入你的建议和想法
+
+  - Utterance:
+      name: 潘潘
+      messages:  
+      - 本喵再附上一份知识点大礼包，你可以保存图片，方便忘记的时候查缺补漏哦
+  - (call): 简版讲述
+
+

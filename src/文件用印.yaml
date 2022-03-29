@@ -1,0 +1,116 @@
+$schema: Dialog
+
+Dialog:
+  title: 文件用印
+
+  characters:
+
+  - name: 潘潘
+    avatar: https://res.pandateacher.com/K3EHRUAO1618814416061.png
+   
+  
+  contents: 
+      
+  - Utterance:
+     name: 潘潘
+     messages:
+     - 文件用印一般有四种情况，你可以根据场景选择：
+
+
+  
+  - RedioInput:
+      options:
+        - 收入证明、工资流水、三方协议、在职/实习证明等
+        - 公众号/抖音号/天猫淘宝店铺/注册；网站信息修改；主体变更等
+        - 落户、贷款申请、补贴申请等
+        - 课程培训证明
+
+
+  - (match):
+      - pattern: 收入证明、工资流水、三方协议、在职/实习证明等
+        contents: 
+      
+        - Utterance:
+            name: 潘潘
+            messages:
+            - 首先你需要在钉钉提交用印申请。
+        - Image:
+            url: https://res.pandateacher.com/A4RQGH8Z1620910179837.gif
+        - Utterance:
+            name: 潘潘
+            messages:
+            - 审批通过后你会收到通知，然后就可以准备盖章了。
+        - Image:
+            url: https://res.pandateacher.com/51FDY57X1620910201332.png
+        - Utterance:
+            name: 潘潘
+            messages:  
+            - 有问题记得钉钉咨询 O2-郭莹。
+
+        - (call) : 路径选择2     
+    
+
+  
+      - pattern: 公众号/抖音号/天猫淘宝店铺/注册；网站信息修改；主体变更等
+        contents: 
+      
+        - Utterance:
+            name: 潘潘
+            messages:
+            - 首先你需要在钉钉提交用印申请。
+        - Image:
+            url: https://res.pandateacher.com/45BWGJ9C1620910180010.gif
+        - Utterance:
+            name: 潘潘
+            messages:
+            - 审批通过后你会收到通知，然后就可以准备盖章了。
+        - Image:
+            url: https://res.pandateacher.com/JMZNRMN31620910203042.png
+       
+
+        - (call) : 路径选择2     
+
+      - pattern: 落户、贷款申请、补贴申请等
+        contents: 
+      
+        - Utterance:
+            name: 潘潘
+            messages:
+            - 首先你需要在钉钉提交用印申请。
+        - Image:
+            url: https://res.pandateacher.com/HUHXLFYR1620910179851.gif
+        - Utterance:
+            name: 潘潘
+            messages:
+            - 审批通过后你会收到通知，然后就可以准备盖章了。
+        - Image:
+            url: https://res.pandateacher.com/CM6PN14M1620910233464.png
+        - Utterance:
+            name: 潘潘
+            messages:  
+            - 有问题记得钉钉咨询 O2-郭莹
+
+        - (call) : 路径选择2   
+  
+ 
+      - pattern: 课程培训证明
+        contents: 
+      
+        - Utterance:
+            name: 潘潘
+            messages:
+            - 首先你需要在钉钉提交用印申请。
+        - Image:
+            url: https://res.pandateacher.com/HUHXLFYR1620910179851.gif
+        - Utterance:
+            name: 潘潘
+            messages:
+            - 审批通过后你会收到通知，然后就可以准备盖章了。
+        - Image:
+            url: https://res.pandateacher.com/WEF958XS1620910201354.png
+        - Utterance:
+            name: 潘潘
+            messages:  
+            - 有问题记得钉钉咨询 法务-海汶
+
+        - (call) : 路径选择2      

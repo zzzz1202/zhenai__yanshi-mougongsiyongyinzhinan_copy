@@ -1,0 +1,29 @@
+$schema: Scene
+
+Scene:
+  contents:
+
+  - TableOfContents:
+      title: 🤓 本指南共两部分
+      chapters:
+      - title: 📁 用印类型
+        description: |
+          用印基本可分为四种类型，不同类型用印流程会在本章中详细说明
+      - title: 🕰 时间地点
+        description: |
+          盖章的时间地点都是固定的，通用型知识点请牢记！
+     
+
+
+  - (match):
+    - pattern: 1
+      contents:
+      - (call): 用印指南
+
+    - pattern: 2
+      contents:
+      - (call): 用印指南
+      
+   
+  
+    

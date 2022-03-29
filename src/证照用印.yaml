@@ -1,0 +1,33 @@
+$schema: Dialog
+
+Dialog:
+  title: 证照用印
+
+  characters:
+
+  - name: 潘潘
+    avatar: https://res.pandateacher.com/K3EHRUAO1618814416061.png
+   
+  
+  contents: 
+      
+  - Utterance:
+     name: 潘潘
+     messages:
+     - 证照用印场景一般如下：
+  - Quotation:
+            text: 营业执照/法人身份证/企业资质证书/知识产权证书等
+  - Utterance:
+     name: 潘潘
+     messages:
+     - 首先你需要在钉钉提交证照审批。
+  - Image:
+            url: https://res.pandateacher.com/G9VJX5UJ1620910179871.gif
+  - Utterance:
+            name: 潘潘
+            messages:
+            - 审批通过后你会收到通知，然后就可以准备盖章了，无需再提交用印申请。
+  - Image:
+            url: https://static.cleword.cn/uploads/162cc699/FM951NjkAnPXxreEKPieF.webp.png
+
+  - (call) : 路径选择3     

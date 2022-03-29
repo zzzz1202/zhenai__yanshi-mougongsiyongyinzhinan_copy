@@ -1,0 +1,35 @@
+$schema: Dialog
+
+Dialog:
+  title: '路径选择2'
+
+  characters:
+
+
+  - name: 潘潘
+    avatar: https://res.pandateacher.com/K3EHRUAO1618814416061.png
+    
+
+ 
+  contents:
+
+  - Utterance:
+      name: 潘潘
+      messages:
+      - 你是否还想了解其他文件用印相关内容
+
+  - RedioInput:
+      options:
+        - 不了，我的疑问已解决
+        - 是的，我还想看看其他
+               
+  - (match):
+      - pattern: 不了，我的疑问已解决
+        contents: 
+        - (call): 答疑版目录
+        
+      - pattern: 是的，我还想看看其他
+        contents: 
+        - (call): 文件用印
+             
+ 

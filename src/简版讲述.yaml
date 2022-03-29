@@ -1,0 +1,78 @@
+$schema: Dialog
+
+Dialog:
+  title: '总结'
+
+  characters:
+
+  - name: 潘潘
+    avatar: https://res.pandateacher.com/K3EHRUAO1618814416061.png
+   
+  contents:
+  - Utterance:
+      name: 潘潘
+      messages:
+      - 除离职外的用印流程统一如下
+  - Image:
+      url: https://res.pandateacher.com/4JLYO11C1620914246355.png
+  - Utterance:
+      name: 潘潘
+      messages:
+      - 当以下四种场景的文件需要用印时，请提交用印申请
+  - Image:
+      url: https://res.pandateacher.com/55Q2SVX91620963574033.png
+  
+  - Utterance:
+      name: 潘潘
+      messages:
+      - 各类文件用印的注意事项要牢记
+  - Image:
+      url: https://res.pandateacher.com/51FDY57X1620910201332.png     
+
+  - Image:
+      url: https://res.pandateacher.com/JMZNRMN31620910203042.png
+  - Image:
+      url: https://res.pandateacher.com/CM6PN14M1620910233464.png     
+
+  - Image:
+      url: https://res.pandateacher.com/WEF958XS1620910201354.png
+  - Utterance:
+      name: 潘潘
+      messages:
+      - 当以下场景的文件需要用印时，请提交合同审批
+  - Image:
+      url: https://res.pandateacher.com/5ESS823L1620968116315.png
+  
+  - Utterance:
+      name: 潘潘
+      messages:
+      - 合同用印的注意事项要牢记 
+  - Image:
+      url: https://res.pandateacher.com/99RYKKB51620968575371.png
+  - Utterance:
+      name: 潘潘
+      messages:
+      - 当以下场景的文件需要用印时，请提交证照审批
+  - Image:
+      url: https://res.pandateacher.com/37UAVUOF1620968116394.png
+  
+  - Utterance:
+      name: 潘潘
+      messages:
+      - 证照用印的注意事项要牢记 
+  - Image:
+      url: https://static.cleword.cn/uploads/162cc699/mkKZh3-ZPcHtzhFr2z81j.webp.png
+  - Utterance:
+      name: 潘潘
+      messages:
+      - 当离职文件需用印时，请提交离职申请，流程如下
+
+  - Image:
+      url: https://res.pandateacher.com/HSHTXI6C1620968637792.png
+  - Utterance:
+      name: 潘潘
+      messages:
+      - 离职用印的注意事项要牢记 
+  - Image:
+      url: https://static.cleword.cn/uploads/162cc699/40j3YDAX-F3aMkVfCC6Ig.webp.png
+ 

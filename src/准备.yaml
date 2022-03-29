@@ -1,0 +1,49 @@
+$schema: Dialog
+
+Dialog:
+  title: '准备'
+
+  characters:
+
+
+  - name: 潘潘
+    avatar: https://res.pandateacher.com/K3EHRUAO1618814416061.png
+    
+
+ 
+  contents:
+
+  - Utterance:
+      name: 潘潘
+      messages:
+      - hello~我是你的小可爱潘潘。
+      - 本喵知道你已经是一个成熟的风变人了，对公司的各种规章制度等等都很了解，但是关于用印，你是不是也遇到过以下的尴尬事？
+  - Image:
+         url: https://static.cleword.cn/images/8Pf1PK6MX5LZ4dFTL2PG2.png
+         大小: 7
+  - Image:
+         url: https://static.cleword.cn/images/LqaRulvOXFk79Mop-mYPP.png
+         大小: 7
+         
+  - Image:
+         url: https://static.cleword.cn/images/EvGwdIF_LhYYu4VuDOFCk.png
+         大小: 7
+  
+  - Utterance:
+      name: 潘潘
+      messages:
+      - 尴尬事小，误事才可怕，所以本喵呕心（bu）沥血（shi）整理出来一份风变史上最强用印指南！  
+      - 本指南和编程课一样，采用了互动学习的模式，只要你动动手指，点击几下回车，所有问题尽在掌握~😎
+
+      
+  - Quotation:
+      text: 🐾：虽然操作简单，但是要认真阅读哦
+
+  - Utterance:
+      name: 潘潘
+      messages:
+      - 本次学习预计花费5-10分钟，准备好了吗，let’s go！    
+  
+  
+  - (call): 路径选择1
+      

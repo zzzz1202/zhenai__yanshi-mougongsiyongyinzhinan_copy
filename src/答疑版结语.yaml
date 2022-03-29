@@ -1,0 +1,32 @@
+$schema: Dialog
+
+Dialog:
+  title: '答疑版结语'
+
+  characters:
+
+  - name: 潘潘
+    avatar: https://res.pandateacher.com/K3EHRUAO1618814416061.png
+   
+  contents:
+
+  - Utterance:
+      name: 潘潘
+      messages:
+      - 恭喜你完成了本次学习
+  - 撒花:
+       occured: true  
+       
+  - 撒花:
+  
+ 
+  - Utterance:
+      name: 潘潘
+      messages:  
+      - 本指南没有满足你的学习需求呢
+      - 如果还有不清楚或者觉得优化的地方可以给本喵提意见哦
+  - 文本输入:
+      缺省显示: 请输入你的建议和想法
+  
+  - (call): 结语
+

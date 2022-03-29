@@ -1,0 +1,50 @@
+$schema: Scene
+
+Scene:
+  contents:
+
+  - TableOfContents:
+      title: 用印指南
+      chapters:
+      - title: 📁 文件用印流程
+        description: |
+          人事/注册备案/证明文件用印可查看文件用印
+      - title: 📁 合同用印流程
+        description: |
+          采购/推广/服务/技术/工程/租赁合同用印可查看合同用印
+      - title: 📁 证照用印流程
+        description: |
+          各类证照/资质/产权证书用印可查看证照用印
+      - title: 📁 离职用印流程
+        description: |
+          离职办理可查看离职用印
+      - title: 🕰 用印时间地点
+        description: |
+          时间地点是固定的，请在规定时间前往
+
+
+
+  - (match):
+    - pattern: 1
+      contents:
+      - (call): 文件用印
+
+    - pattern: 2
+      contents:
+      - (call): 合同用印
+      
+    - pattern: 3
+      contents:
+      - (call): 证照用印
+    - pattern: 4
+      contents:
+      - (call): 离职用印
+
+    - pattern: 5
+      contents:
+      - (call): 时间地点
+      
+  
+
+  
+    
